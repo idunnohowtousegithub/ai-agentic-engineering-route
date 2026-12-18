@@ -2,11 +2,6 @@
 
 A public log of my self-study route into AI engineering, from cloud basics to agents in production. It keeps the backbone of the Johns Hopkins certificate *AI and Agentic Engineering* (4 courses, 3 portfolio projects) using free, open resources, and adds one thread that runs through the whole route: designing AI solutions that protect company data.
 
-**Schedule:** January 4 to June 20, 2027, about 8 hours a week (~195 hours).
-**Rule:** I don't move to the next week until its Build is done and pushed here.
-
-> Independent study plan. Not affiliated with or endorsed by Johns Hopkins University.
-
 ## Route at a glance
 
 | Weeks | Block | Hours | Portfolio project |
