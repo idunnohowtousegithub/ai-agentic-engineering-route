@@ -79,13 +79,13 @@ From week 6 to week 19 I also watch one lecture a week of the [Berkeley Agentic 
 - Done when: at least 18 of the 20 cases pass, and the README names the local model used
 
 #### Week 5: RAG, RAG evaluation and access control
-- [ ] Learn: [LangChain RAG tutorial](https://docs.langchain.com/oss/python/langchain/rag), [Chroma getting started](https://docs.trychroma.com/docs/overview/getting-started) and [metadata filtering](https://docs.trychroma.com/docs/querying-collections/metadata-filtering), [Ragas get started](https://docs.ragas.io/en/stable/getstarted/)
+- [ ] Learn: [LangChain RAG tutorial](https://docs.langchain.com/oss/python/langchain/rag), [Chroma getting started](https://docs.trychroma.com/docs/overview/getting-started) and [metadata filtering](https://docs.trychroma.com/docs/querying-collections/metadata-filtering), [Ragas get started](https://docs.ragas.io/en/stable/getstarted/); OpenAI Academy, [Build with Retrieval-Augmented Generation](https://academy.openai.com) (100 min)
 - [ ] **Build:** Q&A over 3 fictitious PDFs, with Ragas scores before and after one change
 - [ ] **Data-safe build:** each chunk carries an access tag (public, internal, finance-only), and retrieval filters by the role of the user
 - Done when: a Ragas table before and after, and a test proving a sales user gets zero chunks from the finance-only PDF
 
 #### Week 6: Intro to agents: PEAS, environments, ReAct
-- [ ] Learn: [Berkeley CS188: Agents](https://inst.eecs.berkeley.edu/~cs188/textbook/search/agents.html), [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) units 1 and 2, [Introduction to LangGraph](https://academy.langchain.com/courses/intro-to-langgraph) modules 1 and 2
+- [ ] Learn: [Berkeley CS188: Agents](https://inst.eecs.berkeley.edu/~cs188/textbook/search/agents.html), [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) units 1 and 2, [Introduction to LangGraph](https://academy.langchain.com/courses/intro-to-langgraph) modules 1 and 2, [Claude Academy, Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) (the agent loop, tool use and managed agents, 1.5 h)
 - [ ] Berkeley Agentic AI MOOC, lecture 1
 - [ ] **Build:** ReAct agent with 2 tools (a calculator and the week 5 retriever), plus its PEAS table
 - Done when: the agent answers 5 test questions using both tools, and the retriever still applies the role filter
@@ -167,7 +167,7 @@ From week 6 to week 19 I also watch one lecture a week of the [Berkeley Agentic 
 - Done when: recall of 95% or more on the planted PII once my custom rules are in, and the leak test runs in CI
 
 #### Week 17: CI/CD for LLMs, fine-tuning and feedback
-- [ ] Learn: [promptfoo GitHub Action](https://www.promptfoo.dev/docs/integrations/github-action/), [MLX LM LoRA](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md), [MLflow GenAI tracing](https://mlflow.org/docs/latest/genai/tracing)
+- [ ] Learn: [promptfoo GitHub Action](https://www.promptfoo.dev/docs/integrations/github-action/), [MLX LM LoRA](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md), [MLflow GenAI tracing](https://mlflow.org/docs/latest/genai/tracing), OpenAI Academy, [Evaluate AI Applications](https://academy.openai.com) (70 min)
 - [ ] Berkeley Agentic AI MOOC, lecture 10
 - [ ] **Build:** evals that run on every pull request, with tracing on
 - [ ] **Build:** a LoRA fine-tune on my Mac, compared with the base model
@@ -175,7 +175,7 @@ From week 6 to week 19 I also watch one lecture a week of the [Berkeley Agentic 
 - Done when: the pull request shows the eval result, a table compares base and LoRA, and a note says whether the canary came out
 
 #### Week 18: Agents in production: tools, memory, tracing and least privilege
-- [ ] Learn: [Anthropic, Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), Introduction to LangGraph modules 3 to 6, [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol), [PostgreSQL row security policies](https://www.postgresql.org/docs/current/ddl-rowsecurity.html)
+- [ ] Learn: [Anthropic, Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), Introduction to LangGraph modules 3 to 6, [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol), [PostgreSQL row security policies](https://www.postgresql.org/docs/current/ddl-rowsecurity.html), OpenAI Academy, [Design and Build Agentic Systems](https://academy.openai.com) (110 min), [Claude Academy, Introduction to subagents](https://academy.claude.com/courses/introduction-to-subagents) (45 min)
 - [ ] Berkeley Agentic AI MOOC, lecture 11
 - [ ] **Build:** an agent with an API tool, a SQL tool and a RAG tool, with memory and one trace per step
 - [ ] **Data-safe build:** the SQL tool connects with a read-only role, and row security limits each user to their own cost center
@@ -197,7 +197,7 @@ From week 6 to week 19 I also watch one lecture a week of the [Berkeley Agentic 
 - Done when: no arrow crosses a boundary without a threat and a control, and the AIBOM file is in the repo
 
 #### Week 21: Governance, vendor contracts and adoption plan
-- [ ] Learn: [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) and [Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence), [Fed SR 26-2 on model risk](https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm), [Microsoft Responsible AI principles](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices), [Claude Academy, Deploying Claude Enterprise with Confidence](https://academy.claude.com/es/courses/deploying-claude-enterprise-with-confidence), [OpenAI Academy, Data governance and compliance](https://academy.openai.com/en/public/clubs/admins-6o6xf/resources/data-governance-and-compliance), [Anthropic, API and data retention](https://platform.claude.com/docs/en/build-with-claude/api-and-data-retention)
+- [ ] Learn: [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) and [Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence), [Fed SR 26-2 on model risk](https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm), [Microsoft Responsible AI principles](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices), [Claude Academy, Deploying Claude Enterprise with Confidence](https://academy.claude.com/es/courses/deploying-claude-enterprise-with-confidence), [OpenAI Academy, Data governance and compliance](https://academy.openai.com/en/public/clubs/admins-6o6xf/resources/data-governance-and-compliance), [Anthropic, API and data retention](https://platform.claude.com/docs/en/build-with-claude/api-and-data-retention), OpenAI Academy, [Scope AI Solutions](https://academy.openai.com) (30 min)
 - [ ] **Build:** vendor due-diligence checklist: 12 questions on training, retention, access, subprocessors, residency and deletion, answered for 2 providers with links and dates
 - [ ] **Build:** a risk register for project 3
 - [ ] **Build:** a 2-page adoption blueprint that names the owner of each control
@@ -215,7 +215,7 @@ From week 6 to week 19 I also watch one lecture a week of the [Berkeley Agentic 
 ### Wrap-up
 
 #### Week 24: Claude workflows and wrap-up
-- [ ] Learn: [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api)
+- [ ] Learn: [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api), [Claude Academy, Introduction to agent skills](https://academy.claude.com/courses/introduction-to-agent-skills) (1 h)
 - [ ] **Build:** one real work task documented as Plan, Approve, Execute, Iterate, with a data check before Execute and no company data in the repo
 - [ ] **Build:** README and 3-minute video for project 1
 - [ ] **Build:** README and 3-minute video for project 2
@@ -239,4 +239,5 @@ Python, pandas, scikit-learn, LangChain, LangGraph, Chroma, Ragas, MLflow, DVC, 
 
 ## Changes
 
+- 2026-12-20: added 7 free courses from Claude Academy and OpenAI Academy to the Learn lines of weeks 5, 6, 17, 18, 21 and 24. Each one covers a topic of that week from another angle; no week changed its Build.
 - 2026-12-18: the route grew from 20 to 24 weeks to add the data-protection thread. Weeks 2, 14 and 16 are new, the threat-model week became part of the route, and project 3 changed from an agentic shopping assistant to a private-by-design cost automation agent.
