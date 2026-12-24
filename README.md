@@ -49,14 +49,18 @@ From week 6 to week 19 I also watch one lecture a week of the [Berkeley Agentic 
 #### Week 0: Cloud basics
 - Learn: [Microsoft Learn, Describe cloud concepts](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/) (AZ-900)
   - [x] Describe cloud computing
-  - [ ] Describe the benefits of using cloud services
-  - [ ] Describe cloud service types
+  - [x] Describe the benefits of using cloud services
+  - [x] Describe cloud service types
 - [x] **Build:** this public repo, with a README that lists the weeks of the route
 
 ### Block 1: Foundations, data safety and agents
 
 #### Week 1: AI landscape and Python with AI
-- [ ] Learn: [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners), lessons 1 to 3; [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action)
+- Learn: [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners), lessons 1 to 3
+  - [x] Lesson 1: Introduction to generative AI and large language models
+  - [x] Lesson 2: Exploring and comparing different LLMs
+  - [ ] Lesson 3: Using generative AI responsibly
+- [ ] Learn: [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action)
 - [ ] **Build:** data-cleaning script written with Claude Code, with tests and a clean commit history
 - [ ] **Build:** this README updated to the 24-week route
 - Done when: tests pass on a fresh clone, and the README lists the 24 weeks
